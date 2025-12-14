@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #B8B8D1;
+}
+.container{
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    width: 40vh;
+}
+form{
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+form select,button,input{
+    width: 100%;
+    border: none;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+
+form input{
+    border: 1px solid lightgrey;
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.select-container img{
+    max-width: 2rem;
+}
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    border: 1px solid lightgrey; 
+    border-radius: 0.5rem;
+}
+.dropdown i{
+    margin-top: 1rem;
+}
+.select-container select{
+    font-size: 1rem;
+}
+.msg{
+    margin: 2rem 0 2rem 0;
+}
+
+form button{
+    height: 3rem;
+    background-color: #5B5F97;
+    color: white;
+    font-size: 1rem;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+form button:hover{
+    box-shadow: 0 8px 20px #5B5F97;
+    transform: translateY(-4px);
+
+
+} 
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+
+    color: #1f2937;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #6366f1;
+    margin: 0.6rem auto 0;
+    border-radius: 2px;
+}
+ 
